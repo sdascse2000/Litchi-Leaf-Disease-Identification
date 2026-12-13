@@ -1,0 +1,19 @@
+Direction,Model,Evaluation_Subset,N,Accuracy_Pct,Macro_F1,Weighted_F1
+Direction A: Train Dataset 1 -> Test Dataset 2,Custom CNN,In-Source Val (Dataset 1),225,100.0,1.0,1.0
+Direction A: Train Dataset 1 -> Test Dataset 2,Custom CNN,Cross-Source Held-Out Test (Dataset 2),260,4.2308,0.0426,0.0299
+Direction A: Train Dataset 1 -> Test Dataset 2,Custom CNN,Cross-Source All Images (Dataset 2),1719,4.014,0.0446,0.0335
+Direction A: Train Dataset 1 -> Test Dataset 2,EfficientNetB0,In-Source Val (Dataset 1),225,100.0,1.0,1.0
+Direction A: Train Dataset 1 -> Test Dataset 2,EfficientNetB0,Cross-Source Held-Out Test (Dataset 2),260,34.6154,0.3185,0.2776
+Direction A: Train Dataset 1 -> Test Dataset 2,EfficientNetB0,Cross-Source All Images (Dataset 2),1719,32.9843,0.3039,0.2598
+Direction A: Train Dataset 1 -> Test Dataset 2,ViT-Tiny,In-Source Val (Dataset 1),225,100.0,1.0,1.0
+Direction A: Train Dataset 1 -> Test Dataset 2,ViT-Tiny,Cross-Source Held-Out Test (Dataset 2),260,29.2308,0.2693,0.2096
+Direction A: Train Dataset 1 -> Test Dataset 2,ViT-Tiny,Cross-Source All Images (Dataset 2),1719,28.6795,0.2619,0.2015
+Direction B: Train Dataset 2 -> Test Dataset 1,Custom CNN,In-Source Val (Dataset 2),257,98.8327,0.9899,0.9883
+Direction B: Train Dataset 2 -> Test Dataset 1,Custom CNN,Cross-Source Held-Out Test (Dataset 1),227,31.7181,0.277,0.2346
+Direction B: Train Dataset 2 -> Test Dataset 1,Custom CNN,Cross-Source All Images (Dataset 1),1501,30.6462,0.2726,0.2302
+Direction B: Train Dataset 2 -> Test Dataset 1,EfficientNetB0,In-Source Val (Dataset 2),257,99.6109,0.9928,0.9961
+Direction B: Train Dataset 2 -> Test Dataset 1,EfficientNetB0,Cross-Source Held-Out Test (Dataset 1),227,33.0396,0.3506,0.2628
+Direction B: Train Dataset 2 -> Test Dataset 1,EfficientNetB0,Cross-Source All Images (Dataset 1),1501,34.1106,0.3659,0.264
+Direction B: Train Dataset 2 -> Test Dataset 1,ViT-Tiny,In-Source Val (Dataset 2),257,100.0,1.0,1.0
+Direction B: Train Dataset 2 -> Test Dataset 1,ViT-Tiny,Cross-Source Held-Out Test (Dataset 1),227,40.5286,0.4254,0.3132
+Direction B: Train Dataset 2 -> Test Dataset 1,ViT-Tiny,Cross-Source All Images (Dataset 1),1501,39.7735,0.4245,0.2953

@@ -1,0 +1,16 @@
+Model_A,Model_B,Seed,Both_Correct_n11,A_Correct_B_Wrong_n10,A_Wrong_B_Correct_n01,Both_Wrong_n00,Exact_p_value,Significant_at_0.05
+ViT-Tiny,Custom CNN,9,1024,5,1,0,0.21875,False
+ViT-Tiny,Custom CNN,23,1015,9,5,1,0.42395,False
+ViT-Tiny,Custom CNN,29,1020,7,1,2,0.070312,False
+ViT-Tiny,Custom CNN,38,1022,5,3,0,0.726562,False
+ViT-Tiny,Custom CNN,47,1010,13,7,0,0.263176,False
+ViT-Tiny,EfficientNetB0,9,1021,8,0,1,0.007812,True
+ViT-Tiny,EfficientNetB0,23,1018,6,4,2,0.753906,False
+ViT-Tiny,EfficientNetB0,29,1019,8,3,0,0.226562,False
+ViT-Tiny,EfficientNetB0,38,1020,7,2,1,0.179688,False
+ViT-Tiny,EfficientNetB0,47,1013,10,6,1,0.454498,False
+Custom CNN,EfficientNetB0,9,1016,9,5,0,0.42395,False
+Custom CNN,EfficientNetB0,23,1012,8,10,0,0.814529,False
+Custom CNN,EfficientNetB0,29,1013,8,9,0,1.0,False
+Custom CNN,EfficientNetB0,38,1017,8,5,0,0.581055,False
+Custom CNN,EfficientNetB0,47,1008,9,11,2,0.823803,False

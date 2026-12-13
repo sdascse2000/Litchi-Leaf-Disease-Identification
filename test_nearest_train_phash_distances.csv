@@ -1,0 +1,1031 @@
+Class,Filename,Source,Min_pHash_Dist_Same_Class,y_true,cnn_pred,eff_pred,vit_pred
+Anthracnose,src1_Anthrax Leaf00004.JPG,Dataset 2,10,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00005.JPG,Dataset 2,12,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00010.JPG,Dataset 2,18,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00013.JPG,Dataset 2,12,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00032.JPG,Dataset 2,12,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00039.JPG,Dataset 2,16,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00044.JPG,Dataset 2,16,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00047.JPG,Dataset 2,12,0,0,9,9
+Anthracnose,src1_Anthrax Leaf00070.JPG,Dataset 2,12,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00072.JPG,Dataset 2,16,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00073.JPG,Dataset 2,12,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00082.JPG,Dataset 2,12,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00095.JPG,Dataset 2,16,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00098.JPG,Dataset 2,12,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00100.JPG,Dataset 2,16,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00101.JPG,Dataset 2,18,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00102.JPG,Dataset 2,6,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00103.JPG,Dataset 2,12,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00114.JPG,Dataset 2,12,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00126.JPG,Dataset 2,10,0,0,0,0
+Anthracnose,src1_Anthrax Leaf00133.JPG,Dataset 2,16,0,0,3,0
+Anthracnose,src1_Anthrax Leaf00139.JPG,Dataset 2,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_49_IMG_3951.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_50_IMG_3964.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_50_IMG_3968.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_2023_08_20_14_50_IMG_3981.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_2023_08_20_14_50_IMG_3990.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_50_IMG_3997.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_50_IMG_4008.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_50_IMG_4022.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_51_IMG_4029.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_2023_08_20_14_51_IMG_4031.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_51_IMG_4040.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_51_IMG_4057.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_2023_08_20_14_51_IMG_4065.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_51_IMG_4069.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_52_IMG_4097.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_52_IMG_4101.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_52_IMG_4102.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_52_IMG_4122.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_2023_08_20_14_52_IMG_4136.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_2023_08_20_14_52_IMG_4137.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_2023_08_20_14_52_IMG_4141.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_2023_08_20_14_53_IMG_4170.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_2023_08_20_14_53_IMG_4171.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_2023_08_20_14_53_IMG_4172.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_2023_08_20_14_53_IMG_4182.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_53_IMG_4195.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_2023_08_20_14_54_IMG_4216.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_54_IMG_4236.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_2023_08_20_14_54_IMG_4245.jpg,Dataset 1,20,0,0,0,0
+Anthracnose,src2_2023_08_20_14_55_IMG_4255.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_55_IMG_4256.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_55_IMG_4267.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_2023_08_20_14_55_IMG_4278.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_2023_08_20_14_55_IMG_4294.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_56_IMG_4320.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_56_IMG_4326.jpg,Dataset 1,18,0,0,0,0
+Anthracnose,src2_2023_08_20_14_56_IMG_4332.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_2023_08_20_14_56_IMG_4335.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_56_IMG_4342.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_56_IMG_4343.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_2023_08_20_14_56_IMG_4347.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_2023_08_20_14_57_IMG_4354.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_1045.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_1046.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_1059.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_1060.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_20230820_174357.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_20230820_174358.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_20230820_174428.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_IMG_20230820_174537.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_IMG_20230820_174548.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_IMG_20230820_174701.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_174702.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_174706.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_20230820_174819.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_174821.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_20230820_174850.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_20230820_174852.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_20230820_174935.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_174945.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_20230820_174947.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_174955.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_20230820_175000.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_175035.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_20230820_175116.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_20230820_175158.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_IMG_20230820_175201.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_175224.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_20230820_175251.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_20230820_175426.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_20230820_175449.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_175457.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_175632.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_175637.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_IMG_20230820_175708.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_20230820_175709.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_20230820_175835.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_20230820_175936.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_175942.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_20230820_180008.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_20230820_180035.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_20230820_180038.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_20230820_180040.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_20230820_180054.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_20230820_180058.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_3271.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_3275.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_3290.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_3293.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_3295.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_3301.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_3315.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_3322.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_3329.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_3351.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_3357.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_3360.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_3364.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_3387.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_3398.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_IMG_3414.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_3421.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_3437.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_3447.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_4012.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_IMG_4017.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_4018.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_4023.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_4039.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_4049.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_4058.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_4067.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_4072.jpg,Dataset 1,6,0,0,0,0
+Anthracnose,src2_IMG_4079.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_4084.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_4090.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_4105.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_4114.jpg,Dataset 1,8,0,0,0,0
+Anthracnose,src2_IMG_4130.jpg,Dataset 1,10,0,0,0,0
+Anthracnose,src2_IMG_4138.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_4147.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_4149.jpg,Dataset 1,12,0,0,0,0
+Anthracnose,src2_IMG_4160.jpg,Dataset 1,14,0,0,0,0
+Anthracnose,src2_IMG_4161.jpg,Dataset 1,16,0,0,0,0
+Anthracnose,src2_IMG_4165.jpg,Dataset 1,10,0,0,0,0
+Bituminous Leaf,Bituminous Leaf00007.JPG,Dataset 2,8,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00009.JPG,Dataset 2,10,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00012.JPG,Dataset 2,12,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00024.JPG,Dataset 2,14,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00028.JPG,Dataset 2,12,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00030.JPG,Dataset 2,16,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00031.JPG,Dataset 2,16,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00037.JPG,Dataset 2,18,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00043.JPG,Dataset 2,18,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00046.JPG,Dataset 2,16,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00047.JPG,Dataset 2,10,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00049.JPG,Dataset 2,18,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00067.JPG,Dataset 2,16,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00085.JPG,Dataset 2,18,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00101.JPG,Dataset 2,16,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00105.JPG,Dataset 2,18,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00106.JPG,Dataset 2,10,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00115.JPG,Dataset 2,12,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00127.JPG,Dataset 2,14,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00136.JPG,Dataset 2,20,1,1,1,1
+Bituminous Leaf,Bituminous Leaf00137.JPG,Dataset 2,16,1,1,1,1
+Curl Leaf,Curl Leaf00007.JPG,Dataset 2,10,2,2,2,2
+Curl Leaf,Curl Leaf00009.JPG,Dataset 2,16,2,2,2,2
+Curl Leaf,Curl Leaf00012.JPG,Dataset 2,14,2,2,2,2
+Curl Leaf,Curl Leaf00021.JPG,Dataset 2,20,2,2,2,2
+Curl Leaf,Curl Leaf00024.JPG,Dataset 2,14,2,2,2,2
+Curl Leaf,Curl Leaf00031.JPG,Dataset 2,16,2,2,2,2
+Curl Leaf,Curl Leaf00035.JPG,Dataset 2,14,2,2,2,2
+Curl Leaf,Curl Leaf00046.JPG,Dataset 2,16,2,2,2,2
+Curl Leaf,Curl Leaf00047.JPG,Dataset 2,16,2,2,2,2
+Curl Leaf,Curl Leaf00050.JPG,Dataset 2,18,2,2,2,2
+Curl Leaf,Curl Leaf00056.JPG,Dataset 2,12,2,2,2,2
+Curl Leaf,Curl Leaf00064.JPG,Dataset 2,22,2,2,2,2
+Curl Leaf,Curl Leaf00082.JPG,Dataset 2,16,2,2,2,2
+Curl Leaf,Curl Leaf00085.JPG,Dataset 2,14,2,2,2,2
+Curl Leaf,Curl Leaf00094.JPG,Dataset 2,10,2,2,2,2
+Curl Leaf,Curl Leaf00097.JPG,Dataset 2,16,2,2,2,2
+Curl Leaf,Curl Leaf00098.JPG,Dataset 2,18,2,2,2,2
+Curl Leaf,Curl Leaf00103.JPG,Dataset 2,14,2,2,2,2
+Curl Leaf,Curl Leaf00126.JPG,Dataset 2,12,2,2,2,2
+Curl Leaf,Curl Leaf00130.JPG,Dataset 2,10,2,2,2,2
+Curl Leaf,Curl Leaf00140.JPG,Dataset 2,14,2,3,2,2
+Curl Leaf,Curl Leaf00142.JPG,Dataset 2,16,2,2,1,2
+Curl Leaf,Curl Leaf00151.JPG,Dataset 2,14,2,2,2,2
+Curl Leaf,Curl Leaf00156.JPG,Dataset 2,18,2,2,2,2
+Curl Leaf,Curl Leaf00160.JPG,Dataset 2,10,2,2,2,2
+Curl Leaf,Curl Leaf00168.JPG,Dataset 2,14,2,2,2,2
+Curl Leaf,Curl Leaf00172.JPG,Dataset 2,18,2,2,2,2
+Deficiency Leaf,Deficiency Leaf00002.JPG,Dataset 2,22,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00009.JPG,Dataset 2,20,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00021.JPG,Dataset 2,16,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00022.JPG,Dataset 2,14,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00038.JPG,Dataset 2,16,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00040.JPG,Dataset 2,16,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00044.JPG,Dataset 2,14,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00047.JPG,Dataset 2,16,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00055.JPG,Dataset 2,20,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00058.JPG,Dataset 2,18,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00063.JPG,Dataset 2,16,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00082.JPG,Dataset 2,16,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00084.JPG,Dataset 2,20,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00086.JPG,Dataset 2,20,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00095.JPG,Dataset 2,16,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00098.JPG,Dataset 2,16,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00102.JPG,Dataset 2,18,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00103.JPG,Dataset 2,12,3,3,3,3
+Deficiency Leaf,Deficiency Leaf00122.JPG,Dataset 2,16,3,3,3,3
+Dry Leaf,src1_2023_08_20_14_57_IMG_4367.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_2023_08_20_14_57_IMG_4372.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_2023_08_20_14_57_IMG_4387.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_2023_08_20_14_58_IMG_4400.jpg,Dataset 1,12,4,4,4,4
+Dry Leaf,src1_2023_08_20_14_58_IMG_4409.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_IMG_20230820_150353.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_150449_1.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_150456.jpg,Dataset 1,12,4,4,4,4
+Dry Leaf,src1_IMG_20230820_150458.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_IMG_20230820_150916.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_150947.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151002.jpg,Dataset 1,14,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151021_1.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151034_3.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151034_4.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151115_1.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151116_3.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151122_1.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151130_2.jpg,Dataset 1,14,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151130_3.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151131_1.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151131_4.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151132_4.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151133_3.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151135_1.jpg,Dataset 1,14,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151136_1.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151142_1.jpg,Dataset 1,16,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151142_2.jpg,Dataset 1,18,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151145.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151146_1.jpg,Dataset 1,16,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151151_3.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151151_4.jpg,Dataset 1,14,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151154.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151156.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151157.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151158_2.jpg,Dataset 1,12,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151203_1.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_20230820_151213_1.jpg,Dataset 1,12,4,4,4,4
+Dry Leaf,src1_IMG_4175.jpg,Dataset 1,10,4,4,4,4
+Dry Leaf,src1_IMG_4183.jpg,Dataset 1,12,4,4,4,4
+Dry Leaf,src1_IMG_4185.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_IMG_4203.jpg,Dataset 1,12,4,4,4,4
+Dry Leaf,src1_IMG_4209.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_4213.jpg,Dataset 1,14,4,4,4,4
+Dry Leaf,src1_IMG_4216.jpg,Dataset 1,12,4,4,4,4
+Dry Leaf,src1_IMG_4218.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_IMG_4223.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src1_IMG_4229.jpg,Dataset 1,14,4,4,4,4
+Dry Leaf,src1_IMG_4233.jpg,Dataset 1,12,4,4,4,4
+Dry Leaf,src1_IMG_4240.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_4244.jpg,Dataset 1,8,4,4,4,4
+Dry Leaf,src1_IMG_4255.jpg,Dataset 1,6,4,4,4,4
+Dry Leaf,src2_Dry Leaf00005.JPG,Dataset 2,6,4,4,4,4
+Dry Leaf,src2_Dry Leaf00019.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00023.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00027.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00039.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00046.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00048.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00054.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00056.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00060.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00084.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00094.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00101.JPG,Dataset 2,6,4,4,4,4
+Dry Leaf,src2_Dry Leaf00103.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00114.JPG,Dataset 2,8,4,4,4,4
+Dry Leaf,src2_Dry Leaf00126.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00128.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00131.JPG,Dataset 2,18,4,4,4,4
+Dry Leaf,src2_Dry Leaf00139.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00154.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00157.JPG,Dataset 2,6,4,4,4,4
+Dry Leaf,src2_Dry Leaf00158.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00161.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00169.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00172.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00174.JPG,Dataset 2,8,4,4,4,4
+Dry Leaf,src2_Dry Leaf00201.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00204.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00217.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00221.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00225.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00233.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00245.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00250.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00256.JPG,Dataset 2,18,4,4,4,4
+Dry Leaf,src2_Dry Leaf00271.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00277.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00282.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00285.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00287.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00292.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00296.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00301.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00304.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00305.JPG,Dataset 2,20,4,4,4,4
+Dry Leaf,src2_Dry Leaf00306.JPG,Dataset 2,18,4,4,4,4
+Dry Leaf,src2_Dry Leaf00315.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00317.JPG,Dataset 2,12,4,4,4,4
+Dry Leaf,src2_Dry Leaf00322.JPG,Dataset 2,14,4,4,4,4
+Dry Leaf,src2_Dry Leaf00329.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00332.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00339.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00343.JPG,Dataset 2,18,4,4,4,4
+Dry Leaf,src2_Dry Leaf00350.JPG,Dataset 2,18,4,4,4,4
+Dry Leaf,src2_Dry Leaf00354.JPG,Dataset 2,16,4,4,4,4
+Dry Leaf,src2_Dry Leaf00359.JPG,Dataset 2,10,4,4,4,4
+Dry Leaf,src2_Dry Leaf00365.JPG,Dataset 2,16,4,4,4,4
+Felt Leaf,Felt Leaf00020.JPG,Dataset 2,8,5,5,5,5
+Felt Leaf,Felt Leaf00021.JPG,Dataset 2,12,5,5,5,5
+Felt Leaf,Felt Leaf00028.JPG,Dataset 2,8,5,5,5,5
+Felt Leaf,Felt Leaf00034.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00045.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00047.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00049.JPG,Dataset 2,12,5,5,5,5
+Felt Leaf,Felt Leaf00051.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00053.JPG,Dataset 2,10,5,5,5,5
+Felt Leaf,Felt Leaf00059.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00066.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00068.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00071.JPG,Dataset 2,8,5,5,5,5
+Felt Leaf,Felt Leaf00073.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00077.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00096.JPG,Dataset 2,12,5,5,5,5
+Felt Leaf,Felt Leaf00101.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00111.JPG,Dataset 2,18,5,5,5,5
+Felt Leaf,Felt Leaf00115.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00139.JPG,Dataset 2,8,5,5,5,5
+Felt Leaf,Felt Leaf00145.JPG,Dataset 2,20,5,5,5,5
+Felt Leaf,Felt Leaf00150.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00154.JPG,Dataset 2,20,5,5,5,5
+Felt Leaf,Felt Leaf00168.JPG,Dataset 2,18,5,5,5,5
+Felt Leaf,Felt Leaf00186.JPG,Dataset 2,8,5,5,5,5
+Felt Leaf,Felt Leaf00190.JPG,Dataset 2,12,5,5,5,5
+Felt Leaf,Felt Leaf00194.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00195.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00196.JPG,Dataset 2,20,5,5,5,5
+Felt Leaf,Felt Leaf00201.JPG,Dataset 2,18,5,5,5,5
+Felt Leaf,Felt Leaf00209.JPG,Dataset 2,10,5,5,5,5
+Felt Leaf,Felt Leaf00212.JPG,Dataset 2,18,5,5,5,5
+Felt Leaf,Felt Leaf00215.JPG,Dataset 2,18,5,5,5,5
+Felt Leaf,Felt Leaf00216.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00239.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00243.JPG,Dataset 2,18,5,5,5,5
+Felt Leaf,Felt Leaf00255.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00257.JPG,Dataset 2,10,5,5,5,5
+Felt Leaf,Felt Leaf00265.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00268.JPG,Dataset 2,18,5,5,5,5
+Felt Leaf,Felt Leaf00278.JPG,Dataset 2,18,5,5,5,5
+Felt Leaf,Felt Leaf00290.JPG,Dataset 2,10,5,5,5,5
+Felt Leaf,Felt Leaf00316.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00318.JPG,Dataset 2,6,5,5,5,5
+Felt Leaf,Felt Leaf00319.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00329.JPG,Dataset 2,18,5,5,5,5
+Felt Leaf,Felt Leaf00332.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00336.JPG,Dataset 2,14,5,5,5,5
+Felt Leaf,Felt Leaf00348.JPG,Dataset 2,10,5,5,5,5
+Felt Leaf,Felt Leaf00350.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00351.JPG,Dataset 2,6,5,5,5,5
+Felt Leaf,Felt Leaf00352.JPG,Dataset 2,12,5,5,5,5
+Felt Leaf,Felt Leaf00358.JPG,Dataset 2,8,5,5,5,5
+Felt Leaf,Felt Leaf00367.JPG,Dataset 2,16,5,5,5,5
+Felt Leaf,Felt Leaf00372.JPG,Dataset 2,10,5,5,5,5
+Felt Leaf,Felt Leaf00375.JPG,Dataset 2,20,5,5,5,5
+Felt Leaf,Felt Leaf00381.JPG,Dataset 2,12,5,5,5,5
+Fungal Leaf Spot,Fungal Leaf Spot00004.JPG,Dataset 2,18,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00013.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00019.JPG,Dataset 2,18,6,6,7,6
+Fungal Leaf Spot,Fungal Leaf Spot00027.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00037.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00042.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00055.JPG,Dataset 2,18,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00059.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00062.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00063.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00074.JPG,Dataset 2,8,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00087.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00097.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00101.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00112.JPG,Dataset 2,8,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00126.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00133.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00136.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00141.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00152.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00154.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00159.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00174.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00176.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00188.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00195.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00210.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00214.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00220.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00224.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00243.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00249.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00250.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00251.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00254.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00263.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00275.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00290.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00292.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00299.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00306.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00309.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00317.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00318.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00321.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00325.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00341.JPG,Dataset 2,18,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00347.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00349.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00354.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00358.JPG,Dataset 2,8,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00359.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00366.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00370.JPG,Dataset 2,8,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00378.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00379.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00386.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00398.JPG,Dataset 2,8,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00403.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00407.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00422.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00426.JPG,Dataset 2,6,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00428.JPG,Dataset 2,8,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00445.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00461.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00464.JPG,Dataset 2,14,6,6,5,6
+Fungal Leaf Spot,Fungal Leaf Spot00465.JPG,Dataset 2,18,6,6,5,6
+Fungal Leaf Spot,Fungal Leaf Spot00468.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00471.JPG,Dataset 2,8,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00472.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00478.JPG,Dataset 2,10,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00487.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00490.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00504.JPG,Dataset 2,18,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00505.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00524.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00526.JPG,Dataset 2,8,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00536.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00537.JPG,Dataset 2,16,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00543.JPG,Dataset 2,18,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00555.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00560.JPG,Dataset 2,8,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00565.JPG,Dataset 2,14,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00566.JPG,Dataset 2,12,6,6,6,6
+Fungal Leaf Spot,Fungal Leaf Spot00573.JPG,Dataset 2,18,6,6,6,6
+Healthy Leaf,src1_2023_08_20_14_04_IMG_3152.jpg,Dataset 1,8,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_04_IMG_3158.jpg,Dataset 1,6,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_04_IMG_3165.jpg,Dataset 1,10,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_04_IMG_3166.jpg,Dataset 1,12,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_04_IMG_3174.jpg,Dataset 1,12,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_04_IMG_3183.jpg,Dataset 1,6,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_04_IMG_3187.jpg,Dataset 1,6,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_04_IMG_3192.jpg,Dataset 1,8,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_05_IMG_3226.jpg,Dataset 1,14,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_05_IMG_3233.jpg,Dataset 1,12,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_05_IMG_3238.jpg,Dataset 1,18,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_05_IMG_3241.jpg,Dataset 1,12,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_05_IMG_3247.jpg,Dataset 1,20,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_05_IMG_3252.jpg,Dataset 1,14,7,7,7,7
+Healthy Leaf,src1_2023_08_20_14_05_IMG_3255.jpg,Dataset 1,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00008.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00022.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00027.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00033.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00041.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00044.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00049.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00052.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00053.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00054.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00057.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00068.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00076.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00085.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00098.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00101.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00102.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00106.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00111.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00120.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00136.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00139.JPG,Dataset 2,18,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00146.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00148.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00152.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00161.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00164.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00173.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00178.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00191.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00194.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00211.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00212.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00214.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00232.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00236.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00239.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00247.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00248.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00253.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00257.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00267.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00281.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00284.JPG,Dataset 2,18,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00292.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00313.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00329.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00334.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00342.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00348.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00350.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00352.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00360.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00362.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00364.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00365.JPG,Dataset 2,18,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00372.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00382.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00395.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00402.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00409.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00419.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00424.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00427.JPG,Dataset 2,8,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00435.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00448.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00472.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00473.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00478.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00482.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00483.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00491.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00493.JPG,Dataset 2,16,7,9,7,7
+Healthy Leaf,src2_Healthy Leaf00509.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00511.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00525.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00528.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00538.JPG,Dataset 2,6,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00544.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00556.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00557.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00562.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00563.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00568.JPG,Dataset 2,10,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00582.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00583.JPG,Dataset 2,18,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00586.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00592.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00601.JPG,Dataset 2,12,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00608.JPG,Dataset 2,16,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00610.JPG,Dataset 2,18,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00618.JPG,Dataset 2,14,7,7,7,7
+Healthy Leaf,src2_Healthy Leaf00624.JPG,Dataset 2,14,7,7,7,7
+Leaf Blight,src1_IMG_1081.jpg,Dataset 1,6,8,8,8,8
+Leaf Blight,src1_IMG_1084.jpg,Dataset 1,12,8,8,8,8
+Leaf Blight,src1_IMG_1087.jpg,Dataset 1,8,8,8,8,8
+Leaf Blight,src1_IMG_1089.jpg,Dataset 1,8,8,8,8,8
+Leaf Blight,src1_IMG_1092.jpg,Dataset 1,14,8,8,8,8
+Leaf Blight,src1_IMG_20230820_131603.jpg,Dataset 1,8,8,8,8,8
+Leaf Blight,src1_IMG_20230820_131847.jpg,Dataset 1,10,8,8,8,8
+Leaf Blight,src1_IMG_20230820_131924.jpg,Dataset 1,6,8,8,8,8
+Leaf Blight,src1_IMG_20230820_131946.jpg,Dataset 1,14,8,8,8,8
+Leaf Blight,src1_IMG_20230820_132104.jpg,Dataset 1,16,8,8,8,8
+Leaf Blight,src1_IMG_20230820_132157.jpg,Dataset 1,14,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133205.jpg,Dataset 1,16,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133208_1.jpg,Dataset 1,8,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133229.jpg,Dataset 1,16,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133255.jpg,Dataset 1,12,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133329.jpg,Dataset 1,14,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133338.jpg,Dataset 1,14,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133354.jpg,Dataset 1,8,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133415.jpg,Dataset 1,14,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133428.jpg,Dataset 1,6,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133442.jpg,Dataset 1,14,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133559.jpg,Dataset 1,14,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133641.jpg,Dataset 1,8,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133719.jpg,Dataset 1,12,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133739.jpg,Dataset 1,16,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133817.jpg,Dataset 1,10,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133819.jpg,Dataset 1,12,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133830.jpg,Dataset 1,8,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133901.jpg,Dataset 1,12,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133907.jpg,Dataset 1,10,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133951.jpg,Dataset 1,6,8,8,8,8
+Leaf Blight,src1_IMG_20230820_133958.jpg,Dataset 1,16,8,8,8,8
+Leaf Blight,src1_IMG_20230820_134007.jpg,Dataset 1,10,8,8,8,8
+Leaf Blight,src1_IMG_20230820_134022.jpg,Dataset 1,8,8,8,8,8
+Leaf Blight,src1_IMG_20230820_134117.jpg,Dataset 1,8,8,8,8,8
+Leaf Blight,src2_Leaf Blight00005.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00013.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00017.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00025.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00026.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00029.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00030.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00051.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00053.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00054.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00061.JPG,Dataset 2,20,8,8,8,8
+Leaf Blight,src2_Leaf Blight00062.JPG,Dataset 2,10,8,8,8,8
+Leaf Blight,src2_Leaf Blight00071.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00080.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00081.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00083.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00084.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00086.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00099.JPG,Dataset 2,12,8,9,8,8
+Leaf Blight,src2_Leaf Blight00100.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00101.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00103.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00110.JPG,Dataset 2,18,8,8,8,8
+Leaf Blight,src2_Leaf Blight00112.JPG,Dataset 2,18,8,8,8,8
+Leaf Blight,src2_Leaf Blight00114.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00115.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00116.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00119.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00129.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00135.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00138.JPG,Dataset 2,10,8,8,8,8
+Leaf Blight,src2_Leaf Blight00139.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00146.JPG,Dataset 2,16,8,9,8,8
+Leaf Blight,src2_Leaf Blight00150.JPG,Dataset 2,20,8,8,8,8
+Leaf Blight,src2_Leaf Blight00153.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00155.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00169.JPG,Dataset 2,6,8,8,8,8
+Leaf Blight,src2_Leaf Blight00188.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00189.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00191.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00207.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00208.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00230.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00232.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00237.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00245.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00264.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00274.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00275.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00278.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00280.JPG,Dataset 2,18,8,8,8,8
+Leaf Blight,src2_Leaf Blight00282.JPG,Dataset 2,18,8,8,8,8
+Leaf Blight,src2_Leaf Blight00284.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00300.JPG,Dataset 2,18,8,8,8,8
+Leaf Blight,src2_Leaf Blight00320.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00322.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00323.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00329.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00332.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00337.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00345.JPG,Dataset 2,18,8,8,8,8
+Leaf Blight,src2_Leaf Blight00347.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00349.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00357.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00364.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00375.JPG,Dataset 2,10,8,8,8,8
+Leaf Blight,src2_Leaf Blight00384.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00386.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00401.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00412.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00433.JPG,Dataset 2,18,8,8,8,8
+Leaf Blight,src2_Leaf Blight00435.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00443.JPG,Dataset 2,18,8,8,8,8
+Leaf Blight,src2_Leaf Blight00463.JPG,Dataset 2,10,8,8,8,8
+Leaf Blight,src2_Leaf Blight00466.JPG,Dataset 2,18,8,8,8,8
+Leaf Blight,src2_Leaf Blight00468.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00473.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00477.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00488.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00511.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00525.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00527.JPG,Dataset 2,8,8,8,8,8
+Leaf Blight,src2_Leaf Blight00554.JPG,Dataset 2,14,8,8,8,8
+Leaf Blight,src2_Leaf Blight00558.JPG,Dataset 2,12,8,8,8,8
+Leaf Blight,src2_Leaf Blight00559.JPG,Dataset 2,10,8,8,8,8
+Leaf Blight,src2_Leaf Blight00579.JPG,Dataset 2,10,8,8,5,8
+Leaf Blight,src2_Leaf Blight00584.JPG,Dataset 2,16,8,8,8,8
+Leaf Blight,src2_Leaf Blight00591.JPG,Dataset 2,12,8,8,8,8
+Leaf Gall,Leaf Gall00003.JPG,Dataset 2,10,9,9,9,9
+Leaf Gall,Leaf Gall00005.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00006.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00027.JPG,Dataset 2,12,9,9,9,9
+Leaf Gall,Leaf Gall00032.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00034.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00043.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00046.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00050.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00055.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00056.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00063.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00065.JPG,Dataset 2,20,9,9,9,9
+Leaf Gall,Leaf Gall00070.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00113.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00124.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00131.JPG,Dataset 2,12,9,9,9,9
+Leaf Gall,Leaf Gall00132.JPG,Dataset 2,8,9,9,0,9
+Leaf Gall,Leaf Gall00137.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00153.JPG,Dataset 2,10,9,9,9,9
+Leaf Gall,Leaf Gall00164.JPG,Dataset 2,8,9,9,9,9
+Leaf Gall,Leaf Gall00175.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00179.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00184.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00191.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00198.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00200.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00205.JPG,Dataset 2,10,9,9,9,9
+Leaf Gall,Leaf Gall00207.JPG,Dataset 2,12,9,9,9,9
+Leaf Gall,Leaf Gall00208.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00213.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00237.JPG,Dataset 2,12,9,9,9,9
+Leaf Gall,Leaf Gall00242.JPG,Dataset 2,20,9,9,9,9
+Leaf Gall,Leaf Gall00268.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00274.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00281.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00288.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00294.JPG,Dataset 2,12,9,9,9,9
+Leaf Gall,Leaf Gall00295.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00311.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00315.JPG,Dataset 2,20,9,9,9,9
+Leaf Gall,Leaf Gall00325.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00326.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00333.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00340.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00347.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00351.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00357.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00360.JPG,Dataset 2,20,9,9,9,9
+Leaf Gall,Leaf Gall00364.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00365.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00366.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00369.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00370.JPG,Dataset 2,12,9,9,9,9
+Leaf Gall,Leaf Gall00371.JPG,Dataset 2,20,9,9,9,9
+Leaf Gall,Leaf Gall00382.JPG,Dataset 2,20,9,9,9,9
+Leaf Gall,Leaf Gall00384.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00388.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00399.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00400.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00407.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00412.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00418.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00419.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00431.JPG,Dataset 2,20,9,9,9,9
+Leaf Gall,Leaf Gall00434.JPG,Dataset 2,18,9,7,9,9
+Leaf Gall,Leaf Gall00441.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00450.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00485.JPG,Dataset 2,20,9,9,9,9
+Leaf Gall,Leaf Gall00491.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00496.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00501.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00506.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00510.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00511.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00515.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00522.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00524.JPG,Dataset 2,12,9,9,9,9
+Leaf Gall,Leaf Gall00529.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00530.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00539.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00550.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00553.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00581.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00584.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00591.JPG,Dataset 2,8,9,9,9,9
+Leaf Gall,Leaf Gall00596.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00605.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00610.JPG,Dataset 2,16,9,9,9,9
+Leaf Gall,Leaf Gall00614.JPG,Dataset 2,20,9,9,9,9
+Leaf Gall,Leaf Gall00617.JPG,Dataset 2,18,9,9,9,9
+Leaf Gall,Leaf Gall00619.JPG,Dataset 2,14,9,9,9,9
+Leaf Gall,Leaf Gall00622.JPG,Dataset 2,12,9,9,9,9
+Litchi Algal Spot,IMG_1124.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_1127.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_1128.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_1135.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_1145.jpg,Dataset 1,16,10,10,10,10
+Litchi Algal Spot,IMG_1149.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_1155.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_1174.jpg,Dataset 1,16,10,10,10,10
+Litchi Algal Spot,IMG_1195.jpg,Dataset 1,14,10,10,10,10
+Litchi Algal Spot,IMG_1196.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_1204.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_1226.jpg,Dataset 1,18,10,10,10,10
+Litchi Algal Spot,IMG_1228.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_1232.jpg,Dataset 1,14,10,10,10,10
+Litchi Algal Spot,IMG_1247.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_1249.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_1255.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_1262.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_1265.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_1266.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_1267.jpg,Dataset 1,14,10,10,10,10
+Litchi Algal Spot,IMG_1272.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3461.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3462.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3465.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3481.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3485.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3486.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3487.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3490.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3496.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3497.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3498.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3515.jpg,Dataset 1,14,10,10,10,10
+Litchi Algal Spot,IMG_3517.jpg,Dataset 1,14,10,10,10,10
+Litchi Algal Spot,IMG_3521.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3538.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3539.jpg,Dataset 1,14,10,10,10,10
+Litchi Algal Spot,IMG_3565.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3600.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3609.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3610.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3612.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3620.jpg,Dataset 1,20,10,10,10,10
+Litchi Algal Spot,IMG_3621.jpg,Dataset 1,20,10,10,10,10
+Litchi Algal Spot,IMG_3622.jpg,Dataset 1,16,10,10,10,10
+Litchi Algal Spot,IMG_3643.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3645.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3658.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3660.jpg,Dataset 1,16,10,10,10,10
+Litchi Algal Spot,IMG_3662.jpg,Dataset 1,20,10,10,10,10
+Litchi Algal Spot,IMG_3679.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3685.jpg,Dataset 1,20,10,10,10,10
+Litchi Algal Spot,IMG_3690.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3694.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3697.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3715.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3717.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3724.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3730.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3738.jpg,Dataset 1,16,10,10,10,10
+Litchi Algal Spot,IMG_3741.jpg,Dataset 1,16,10,10,10,10
+Litchi Algal Spot,IMG_3759.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3780.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3785.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3796.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3798.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3805.jpg,Dataset 1,6,10,10,10,10
+Litchi Algal Spot,IMG_3828.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3834.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3846.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3873.jpg,Dataset 1,14,10,10,10,10
+Litchi Algal Spot,IMG_3880.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3886.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3892.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3909.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3922.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3924.jpg,Dataset 1,10,10,10,10,10
+Litchi Algal Spot,IMG_3930.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3941.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3943.jpg,Dataset 1,14,10,10,10,10
+Litchi Algal Spot,IMG_3945.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3960.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3961.jpg,Dataset 1,12,10,10,10,10
+Litchi Algal Spot,IMG_3969.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3982.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3989.jpg,Dataset 1,8,10,10,10,10
+Litchi Algal Spot,IMG_3990.jpg,Dataset 1,6,10,10,10,10
+Litchi Leaf Mites,2023_08_20_14_36_IMG_3491.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_36_IMG_3493.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_37_IMG_3498.jpg,Dataset 1,8,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_37_IMG_3526.jpg,Dataset 1,12,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_37_IMG_3532.jpg,Dataset 1,6,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_37_IMG_3538.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_38_IMG_3581.jpg,Dataset 1,6,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_38_IMG_3582.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_38_IMG_3597.jpg,Dataset 1,12,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_38_IMG_3610.jpg,Dataset 1,6,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_39_IMG_3623.jpg,Dataset 1,8,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_39_IMG_3640.jpg,Dataset 1,8,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_40_IMG_3652.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_40_IMG_3656.jpg,Dataset 1,6,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_40_IMG_3659.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_40_IMG_3666.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_40_IMG_3677.jpg,Dataset 1,8,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_40_IMG_3680.jpg,Dataset 1,12,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_41_IMG_3703.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_41_IMG_3719.jpg,Dataset 1,6,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_41_IMG_3725.jpg,Dataset 1,6,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_41_IMG_3734.jpg,Dataset 1,8,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_42_IMG_3750.jpg,Dataset 1,6,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_42_IMG_3754.jpg,Dataset 1,8,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_43_IMG_3770.jpg,Dataset 1,12,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_43_IMG_3772.jpg,Dataset 1,12,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_43_IMG_3786.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_43_IMG_3789.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_43_IMG_3793.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_43_IMG_3795.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_43_IMG_3799.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_44_IMG_3802.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_44_IMG_3804.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_44_IMG_3825.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_45_IMG_3829.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_45_IMG_3831.jpg,Dataset 1,20,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_45_IMG_3842.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_45_IMG_3843.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_45_IMG_3848.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_45_IMG_3851.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_46_IMG_3861.jpg,Dataset 1,6,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_46_IMG_3879.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_46_IMG_3887.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_46_IMG_3888.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_47_IMG_3899.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_47_IMG_3907.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_47_IMG_3908.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_48_IMG_3923.jpg,Dataset 1,12,11,11,11,11
+Litchi Leaf Mites,2023_08_20_14_48_IMG_3931.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,IMG_1062.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,IMG_1063.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,IMG_1068.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,IMG_1072.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,IMG_1104.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,IMG_1106.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,IMG_1118.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,IMG_20230820_180605.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,IMG_20230820_180637.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,IMG_20230820_180827.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,IMG_20230820_180837.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,IMG_4680.jpg,Dataset 1,12,11,11,11,11
+Litchi Leaf Mites,IMG_4686.jpg,Dataset 1,8,11,11,11,11
+Litchi Leaf Mites,IMG_4691.jpg,Dataset 1,6,11,11,11,11
+Litchi Leaf Mites,IMG_4700.jpg,Dataset 1,16,11,11,11,11
+Litchi Leaf Mites,IMG_4703.jpg,Dataset 1,10,11,11,11,11
+Litchi Leaf Mites,IMG_4715.jpg,Dataset 1,12,11,11,11,11
+Litchi Leaf Mites,IMG_4717.jpg,Dataset 1,12,11,11,11,11
+Litchi Leaf Mites,IMG_4720.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,IMG_4723.jpg,Dataset 1,18,11,11,11,11
+Litchi Leaf Mites,IMG_4728.jpg,Dataset 1,14,11,11,11,11
+Litchi Leaf Mites,IMG_4729.jpg,Dataset 1,10,11,11,11,11
+Litchi Mayetiola,2023_08_20_13_55_IMG_2786.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_55_IMG_2796.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_55_IMG_2807.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_56_IMG_2853.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_56_IMG_2880.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_56_IMG_2887.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_58_IMG_2894.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_58_IMG_2897.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_58_IMG_2906.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_58_IMG_2907.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_58_IMG_2911.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_59_IMG_2920.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_59_IMG_2926.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_59_IMG_2930.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_59_IMG_2932.jpg,Dataset 1,16,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_59_IMG_2937.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_59_IMG_2956.jpg,Dataset 1,14,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_59_IMG_2960.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_59_IMG_2972.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_13_59_IMG_2974.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_00_IMG_2978.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_00_IMG_2979.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_00_IMG_2997.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_00_IMG_3001.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_00_IMG_3006.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_00_IMG_3009.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_00_IMG_3013.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_01_IMG_3023.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_01_IMG_3026.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3039.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3043.jpg,Dataset 1,14,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3048.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3049.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3053.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3060.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3065.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3078.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3082.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3088.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3096.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_02_IMG_3105.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_03_IMG_3110.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_03_IMG_3126.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,2023_08_20_14_03_IMG_3141.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134238.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134332.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134344.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134411.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134538.jpg,Dataset 1,16,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134546.jpg,Dataset 1,18,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134558.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134634.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134658.jpg,Dataset 1,18,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134713.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134724.jpg,Dataset 1,18,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134742.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134748.jpg,Dataset 1,18,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134827.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,IMG_20230820_134948.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,IMG_20230820_135042.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,IMG_20230820_140911.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,IMG_20230820_140915.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,IMG_20230820_140916.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,IMG_20230820_140942.jpg,Dataset 1,18,12,12,12,12
+Litchi Mayetiola,IMG_20230820_140948.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141024.jpg,Dataset 1,14,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141027.jpg,Dataset 1,14,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141121.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141131.jpg,Dataset 1,16,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141229.jpg,Dataset 1,14,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141233.jpg,Dataset 1,8,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141256.jpg,Dataset 1,6,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141306.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141313.jpg,Dataset 1,16,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141441.jpg,Dataset 1,16,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141444.jpg,Dataset 1,12,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141451.jpg,Dataset 1,14,12,12,12,12
+Litchi Mayetiola,IMG_20230820_141453.jpg,Dataset 1,10,12,12,12,12
+Litchi Mayetiola,IMG_20230820_180913.jpg,Dataset 1,14,12,12,12,12
+Litchi Mayetiola,IMG_20230820_180928.jpg,Dataset 1,14,12,12,12,12
+Litchi Mayetiola,IMG_20230820_180937.jpg,Dataset 1,14,12,12,12,12
+Litchi Mayetiola,IMG_20230820_181029.jpg,Dataset 1,16,12,12,12,12
